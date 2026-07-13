@@ -1,3 +1,17 @@
+<!-- ARCHIVE NOTICE -->
+> [!IMPORTANT]
+> **📦 Archived — How 2 Vote continues at [how2vote.au](https://how2vote.au).**
+>
+> This repository held the project's early public data pipeline (2018–2019) and is
+> retained for historical reference only. It is no longer maintained.
+>
+> - **Website:** [how2vote.au](https://how2vote.au)
+> - **Current codebase:** [github.com/National-Digital/how2vote.au](https://github.com/National-Digital/how2vote.au)
+>
+> This repository's commit history has been preserved as an ancestor of the current codebase.
+
+---
+
 # Overview
 
 The objective of this project is to create a data file revealing how Australia's political parties voted on issues in federal parliament.
