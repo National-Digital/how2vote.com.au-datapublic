@@ -3,9 +3,12 @@
 > **📦 Archived — How 2 Vote continues at [how2vote.au](https://how2vote.au).**
 >
 > This repository held the project's early public data pipeline (2018–2019) and is
-> retained for historical reference only. It is no longer maintained. The project's
-> full history, including these commits, is preserved in the current
-> [how2vote.au](https://how2vote.au) codebase.
+> retained for historical reference only. It is no longer maintained.
+>
+> - **Website:** [how2vote.au](https://how2vote.au)
+> - **Current codebase:** [github.com/National-Digital/how2vote.au](https://github.com/National-Digital/how2vote.au)
+>
+> This repository's commit history has been preserved as an ancestor of the current codebase.
 
 ---
 
